@@ -1,1 +1,1 @@
-thruput-io/gettoken v0.1.263
+thruput-io/gettoken v0.1.278
